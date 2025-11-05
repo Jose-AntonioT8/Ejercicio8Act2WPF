@@ -1,0 +1,13 @@
+﻿<Window x:Class="WPF_Basicos.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Height="300" Width="500">
+
+    <WrapPanel HorizontalAlignment="Left" VerticalAlignment="Top">
+        <Button Content="Botón 1" Margin=""/>
+        <Button Content="Botón 2" Margin=""/>
+        <Button Content="Botón 3" Margin=""/>
+        <Button Content="Botón 4" Margin=""/>
+        <Button Content="Botón 5" Margin=""/>
+    </WrapPanel>
+</Window>
